@@ -12,18 +12,7 @@ An AI-powered CLI typing trainer with personalized error analysis, built with Re
 
 ## Screenshots
 
-```
-╔════════════════════════════════════════╗
-║      TYPING TRAINER                    ║
-║      AI-Powered Practice               ║
-╚════════════════════════════════════════╝
-
-▶ Start New Test
-  Practice Weak Characters (5 weak chars)
-  View Statistics
-  Exit
-```
-
+![Main Menu](/main_menu.png?raw=true "Main Menu")
 ## Installation
 
 ### Prerequisites
