@@ -197,7 +197,7 @@ Contributions are welcome! Please feel free to submit issues and pull requests.
 
 ## License
 
-ISC License - see package.json for details.
+MIT License
 
 ## Acknowledgments
 
